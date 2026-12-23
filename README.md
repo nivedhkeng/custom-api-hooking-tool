@@ -17,7 +17,7 @@ This framework was built to study **Dynamic Binary Instrumentation** and **Malwa
 
 ## 📖 Deep Dive Analysis
 For a comprehensive breakdown of the methodology, memory forensic results, and full workflow:
-Click on the **[Detailed Report](./Detailed-Report/report.txt)** for a full reference and workflow analysis (13,000+ words).
+Click on the **[Detailed Report](./Detailed-Report/report.txt)** for a full reference and workflow analysis 
 
 
 ## 🛡️ Defensive Perspective (Blue Team)
